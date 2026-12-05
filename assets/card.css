@@ -1,0 +1,8 @@
+:root{--paper:#faf8f1;--ink:#282621;--muted:#655f56;--rule:#c8c3b8;--blue:#355c73;--rust:#a44a32;--serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;--sans:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+.card{width:1080px;height:1440px;padding:64px 72px;display:flex;flex-direction:column;font:34px/1.55 var(--serif);background:var(--paper)}
+header,footer{font:24px/1.4 var(--serif);color:var(--muted);display:flex;justify-content:space-between;align-items:baseline;padding:0 0 20px;border-bottom:1px solid var(--rule)}
+footer{padding:18px 0 0;border-bottom:0;border-top:1px solid var(--rule);margin-top:auto}
+h1{font:600 64px/1.25 var(--serif);margin:44px 0 28px;letter-spacing:-1px}p{margin:0 0 24px}.lede{font-size:35px;line-height:1.55;max-width:890px}
+.columns{display:grid;grid-template-columns:minmax(0,2.65fr) minmax(0,1fr);gap:34px;align-items:start;margin:32px 0}
+.main{min-width:0}.notes{font:28px/1.5 var(--serif);color:var(--muted);padding-left:22px;border-left:1px solid var(--rule)}.notes p{margin:0 0 28px}.note-index{color:var(--rust);font-weight:600}.wide{margin:32px 0}.figure{margin:0}.figure svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--sans)}.figure figcaption{font:27px/1.5 var(--serif);margin-top:20px;color:var(--muted)}.conclusion{font-size:32px;margin:20px 0 30px;padding-top:24px;border-top:1px solid var(--rule)}
