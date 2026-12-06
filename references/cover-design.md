@@ -13,10 +13,10 @@
 
 1. 尺寸继承系列（默认 1080×1440）。独立封面可不计入正文页数，无需页码、旁注、结论区。
 2. 主标题明确识别文章主题，默认单行，优先精炼标题，再适度调整字号；仅在有明确语义或构图收益时采用多行，默认使用已确认的粗宋体；在 64px 基准上按实际版心测量后适度放大，避免挤压边距。副标题仅在提供独立信息或确有系列出版需要时保留。
-3. 延续已确认的古典书籍字体、纸色和精密矢量图解规则；建议 76–82px 边距，主图约占页面 40–55%，具体依内容调整。书籍感来自版心、排版和准确图形，不来自做旧纹理。
+3. 延续已确认的 L02 字体、L04 色板和 L03 精密矢量图解规则；可按已确认的 [L05 艺术指导](art-direction.md) 提升封面表现强度；建议 76–82px 边距，主图约占页面 40–55%，具体依内容调整。书籍感来自版心、排版和准确图形，不来自做旧纹理。
 4. A+C 优先一个主视觉，采用简化系统边界、结构剖示或代表性图解。D 优先统一尺度的图形目录。视觉元素必须解释主题；不叠加无关插画、大数字、全量架构和完整结论。
 5. 简化不改变技术语义。节点、箭头、边界、数量及状态必须与原文一致；不同职责不得合并成误导性连接。无真实证据的效果图不得伪装成实测。
 6. 保留可编辑 SVG/HTML 与 PNG；关键文字、数据、连接关系以确定性矢量方式渲染。若用生图探索外观，正式交付前重建并校验图形，不把位图包进 SVG 冒充可编辑文件。
 7. 手机宽度检查主题识别、字形、主图标注、边距与系列一致性。删掉不必要的辅助标签和重复图例。图解封面与正文第一张应分工而非重复。
 
-参考：Segel & Heer, Narrative Visualization: Telling Stories with Data (2010), https://doi.org/10.1109/TVCG.2010.179 （Establishing Shot / Visual Structuring）；古典书籍 Title Page / Frontispiece 传统；[归藏 Content Planning](https://github.com/op7418/guizang-social-card-skill/blob/main/references/content-planning.md)。字体与配色以 [古典科学出版物视觉规范](classical-book-typography.md) 为准。
+参考：Segel & Heer, Narrative Visualization: Telling Stories with Data (2010), https://doi.org/10.1109/TVCG.2010.179 （Establishing Shot / Visual Structuring）；古典书籍 Title Page / Frontispiece 传统；[归藏 Content Planning](https://github.com/op7418/guizang-social-card-skill/blob/main/references/content-planning.md)。默认字体见 [古典科学出版物视觉规范](classical-book-typography.md)，色彩见 [L04 色彩体系](color-system.md)，艺术方向见 [L05 艺术指导](art-direction.md)。
